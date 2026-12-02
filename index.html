@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
@@ -188,36 +189,3 @@
         </div>
       </div>
       <div class="row-3" style="margin-top:10px">
-<script>
-function enterAppDashboard() {
-  const loginBox = document.getElementById('loginScreen') ||
-                   document.getElementById('login-box') ||
-                   document.getElementById('authScreen') ||
-                   document.querySelector('.login-container, .login-box, .auth-box, [class*="login"]');
-  if (loginBox) {
-    loginBox.style.display = 'none';
-  }
-
-  const appBox = document.getElementById('app') ||
-                 document.getElementById('dashboard') ||
-                 document.getElementById('mainApp') ||
-                 document.getElementById('appScreen') ||
-                 document.querySelector('.app-container, .dashboard, .main-content, [class*="dashboard"], [class*="app-"]');
-  if (appBox) {
-    appBox.style.display = 'block';
-    appBox.classList.remove('hidden', 'd-none');
-  }
-}
-
-if (typeof window.login !== 'function') {
-  window.login = function () {
-    enterAppDashboard();
-  };
-}
-
-if (typeof window.quickDemo !== 'function') {
-  window.quickDemo = function () {
-    enterAppDashboard();
-  };
-}
-</script>
